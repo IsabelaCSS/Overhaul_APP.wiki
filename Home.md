@@ -1,0 +1,1 @@
+A Tela Home possui uma imagem da logo da empresa Overhaul juntamente com uma barra de pesquisa abaixo. Em seguida é apresentado um carrosel com as marcas automotivas parceiras sendo elas: Mercedes, Audi, BMW, Nissan e Toyota.
