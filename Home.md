@@ -1,7 +1,6 @@
 # Explicação Tela Home #
      
      
-***
 A Tela Home possui uma imagem da logo da empresa Overhaul juntamente 
 com uma barra de pesquisa abaixo onde o usuário irá buscar sobre o produto
 desejado, em seguida é apresentado um carrossel com as marcas automotivas 
