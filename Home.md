@@ -22,9 +22,35 @@ de telefone.
 
 # __WIDGETS__ #
 
-
-***
+Button, GridView 
 
 # __CODIGO DE IMPLEMENTAÇÃO - Tela Home__ #
 
-***
+const SizedBox(height: 10),
+                    GridView.count(
+                      shrinkWrap: true,
+                      crossAxisCount: 2,
+                      mainAxisSpacing: 10,
+                      crossAxisSpacing: 10,
+                      childAspectRatio: 0.75,
+                      physics: const NeverScrollableScrollPhysics(), // Exibe apenas os 4 principais carros
+                      padding: const EdgeInsets.symmetric(horizontal: 12.0), // Margem lateral
+                      children: mainCarros.map((carro) {
+                        return GestureDetector(
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => DetalhesCarro(carro: carro),
+                              ),
+                            );
+                          },
+                          child: ProductCard(
+                            imagePath: carro.image,
+                            productName: carro.nome,
+                            preco: carro.preco,
+                            avaliacao: carro.avaliacao,
+                          ),
+                        );
+                      }).toList(),
+                    ),
