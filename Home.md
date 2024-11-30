@@ -1,4 +1,4 @@
-# __Explicação Tela Home__ #
+# Explicação Tela Home #
      
      
 ***
