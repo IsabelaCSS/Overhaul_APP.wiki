@@ -2,7 +2,7 @@
 
 ***
 
-   Nessa tela é mostrado ao usuário uma foto e descrição sobre o carro, obtendo informações de quais cores estão disponíveis, avaliação, modelos e preço do automóvel. Caso o usuário ter interesse de compra do veículo, o botão "Comprar" direcionará o usuário ao site da Overhaul, onde o cliente poderá realizar a compra do carro com as informações escolhidas no aplicativo. 
+  >  Nessa tela é mostrado ao usuário uma foto e descrição sobre o carro, obtendo informações de quais cores estão disponíveis, avaliação, modelos e preço do automóvel. Caso o usuário ter interesse de compra do veículo, o botão "Comprar" direcionará o usuário ao site da Overhaul, onde o cliente poderá realizar a compra do carro com as informações escolhidas no aplicativo. 
 
 ***
 
