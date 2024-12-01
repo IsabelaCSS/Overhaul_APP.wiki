@@ -1,4 +1,4 @@
-# Explicação Tela Home #
+# Explicação Tela Main #
      
      
 > A Tela Home possui uma imagem da logo da empresa Overhaul juntamente 
@@ -14,7 +14,7 @@ de telefone.
 
 ***
 
-# __Tela Home__ #
+# __Tela Main__ #
 
 ![image](https://github.com/user-attachments/assets/75e12da0-9ea5-4451-beaf-de50a2dce30f)
 
