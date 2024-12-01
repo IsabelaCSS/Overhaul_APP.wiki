@@ -6,10 +6,60 @@
 
 ***
 
-# **Itens Adicionais**
+# __Tela Home__ #
+
+![image](https://github.com/user-attachments/assets/8aa33334-b06a-4691-a462-b6f53a4e458b)
 
 ***
+# __WIDGETS__ #
 
-Logo abaixo o botão "Itens Adicionais" irá indicar uma lista com todos os itens opcionais disponíveis do veículo e um botão "Marcar Test Drive" que ao clicar o cliente será direcionado ao site na área de agendamento do test drive do veículo escolhido.
-
+Image e ListTile
 ***
+
+# __CÓDIGO DE IMPLEMENTAÇÃO - Tela Home__ #
+## Imagem
+
+        body: SingleChildScrollView(
+          child: Column(
+            children: [
+              Image.asset(
+                carro.image, // Imagem do carro
+                width: 440,
+                height: 320,
+                fit: BoxFit.cover,
+              ),
+
+## ListTile
+                    ListTile(
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(
+                        '  ${carro.nome}', // Nome do carro
+                        style: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 28,
+                        ),
+                      ),
+                      subtitle: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const SizedBox(height: 0),
+                          Text(
+                            '     Modelo: ${carro.modelo}', // Modelo do carro
+                            style: const TextStyle(fontSize: 17),
+                          ),
+                          Text(
+                            '     Preço: ${carro.preco}', // Preço do carro
+                            style: const TextStyle(fontSize: 17),
+                          ),
+                        ],
+                      ),
+                      trailing: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(Icons.star, color: Colors.yellow),
+                          const SizedBox(width: 5),
+                          Text('(${carro.avaliacao})         '), // Avaliação do carro
+                        ],
+                      ),
+                    ),
+
